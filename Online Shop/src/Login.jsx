@@ -46,7 +46,7 @@ async   function handle(e){
     </div>
     <div >
         <div  className="flex items-center justify-center">
-    <input  type={btntype?"text":'password'}  value={password}     className="  ml-10  px-2 py-2    mx-3 my-2  rounded-lg  border-b-3   border-b-yellow-500"  placeholder="password" name="" id=""   onChange={(e)=>{
+    <input  type={btntype?"text":'password'}  value={password}     className="  ml-9  px-2 py-2    mx-3 my-2  rounded-lg  border-b-3   border-b-yellow-500"  placeholder="password" name="" id=""   onChange={(e)=>{
    setpassword(e.target.value)
     }}   />
     <h2 onClick={()=>{
